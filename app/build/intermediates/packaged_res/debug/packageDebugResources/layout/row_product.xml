@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="10dp"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:id="@+id/nameText" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textStyle="bold" android:textSize="16sp"/>
+    <TextView android:id="@+id/priceText" android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Qty: "/>
+        <Button android:id="@+id/minusButton" android:layout_width="48dp"
+            android:layout_height="42dp" android:text="-"/>
+        <TextView android:id="@+id/quantityText" android:layout_width="42dp"
+            android:layout_height="wrap_content" android:gravity="center" android:text="1"/>
+        <Button android:id="@+id/plusButton" android:layout_width="48dp"
+            android:layout_height="42dp" android:text="+"/>
+        <Button android:id="@+id/removeButton" android:layout_width="wrap_content"
+            android:layout_height="42dp" android:text="Remove"/>
+    </LinearLayout>
+</LinearLayout>

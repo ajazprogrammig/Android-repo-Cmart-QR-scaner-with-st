@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.cmart.billing.app-debug-26:/layout_activity_main.xml.flat",
+        "source": "com.cmart.billing.app-main-28:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.cmart.billing.app-debug-26:/layout_row_product.xml.flat",
+        "source": "com.cmart.billing.app-main-28:/layout/row_product.xml"
+    }
+]

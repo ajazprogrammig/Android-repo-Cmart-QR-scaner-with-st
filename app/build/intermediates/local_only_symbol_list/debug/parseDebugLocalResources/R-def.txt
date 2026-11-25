@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+id clearButton
+id minusButton
+id nameText
+id plusButton
+id priceText
+id printButton
+id productRecycler
+id quantityText
+id removeButton
+id scanButton
+id totalText
+layout activity_main
+layout row_product
+style AppTheme
