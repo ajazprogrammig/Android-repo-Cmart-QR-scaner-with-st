@@ -5,8 +5,8 @@ public class SaleRequest {
   public SaleRequest(List<Item> items){this.items=items;}
   public List<Item> getItems(){return items;}
   public static class Item {
-    private Long productId; private Integer quantity;
-    public Item(Long id,int qty){productId=id;quantity=qty;}
-    public Long getProductId(){return productId;} public Integer getQuantity(){return quantity;}
+    private String productId; private Integer quantity;
+    public Item(String id,int qty){productId=id;quantity=qty;}
+    public String getProductId(){return productId;} public Integer getQuantity(){return quantity;}
   }
 }
